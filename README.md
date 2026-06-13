@@ -1,5 +1,7 @@
 # Local Agent Orchestrator
 
+![Local Agent Orchestrator demo](assets/demo.jpg)
+
 Demonstration of capabilities for running several local LLM
 agents against a single OpenAI-compatible `llama-server`.
 
